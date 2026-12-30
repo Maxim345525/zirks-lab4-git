@@ -7,6 +7,7 @@ if (-not $env:GITHUB_ACTIONS) {
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $OutputEncoding = [Text.Encoding]::UTF8
 $out = "$env:GITHUB_WORKSPACE\lab5\out"; $tmp = $env:RUNNER_TEMP
+Remove-Item $out -Recurse -ErrorAction SilentlyContinue
 New-Item $out -ItemType Directory -Force | Out-Null
 
 # Виконує команду та записує її разом із виводом у файл
@@ -120,7 +121,7 @@ foreach ($g in $plan.Keys) {
   $a.AddAuditRule((New-Object Security.AccessControl.FileSystemAuditRule($all,'FullControl','ContainerInherit,ObjectInherit','None','Failure')))
   Set-Acl $d $a
 }
-Show '08_acl' 'icacls D:\07_Folder_0*'
+Show '08_acl' '1..4 | ForEach-Object { $d = "D:\07_Folder_0$_"; (Get-Acl $d).Access | Select-Object @{n="Folder";e={Split-Path $d -Leaf}}, @{n="Identity";e={$_.IdentityReference.Value -replace ".*\\"}}, FileSystemRights, IsInherited } | Format-Table -AutoSize'
 Show '08_acl' '(Get-Acl D:\07_Folder_02 -Audit).Audit | Format-List IdentityReference, FileSystemRights, AuditFlags'
 
 # Матриця доступу: по одному користувачу з кожної групи
@@ -166,7 +167,11 @@ Ev '21_ev_policy' 'Authentication Policy Change' $t 4717 $sid
 $t = Get-Date
 icacls D:\07_Folder_02 /grant "07_Група користувачів:(OI)(CI)R" | Out-Null
 Ev '21_ev_policy' 'Зміна дозволів теки' $t 4670 'Folder_02'
+$a = Get-Acl D:\07_Folder_02 -Audit
+$a.AddAuditRule((New-Object Security.AccessControl.FileSystemAuditRule($all,'ChangePermissions','ContainerInherit,ObjectInherit','None','Success')))
+Set-Acl D:\07_Folder_02 $a; $t = Get-Date
 icacls D:\07_Folder_02 /remove "07_Група користувачів" | Out-Null
+Ev '21_ev_policy' 'Зміна дозволів теки з SACL на успіх' $t 4670 'Folder_02'
 
 # г) процеси, привілеї, система
 $t = Get-Date
