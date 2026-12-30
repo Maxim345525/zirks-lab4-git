@@ -1,0 +1,30 @@
+name: lab5
+on:
+  push:
+    branches: [lab5-windows-audit]
+    paths: ['.github/workflows/lab5.yml', 'lab5/*.ps1']
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: windows-2022
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run lab
+        shell: pwsh
+        run: |
+          foreach ($f in 'lab5','gui') {
+            $s = Get-Content "lab5/$f.ps1" -Raw -Encoding utf8
+            Set-Content "$env:RUNNER_TEMP/$f.ps1" $s -Encoding utf8BOM
+            powershell -NoProfile -ExecutionPolicy Bypass -File "$env:RUNNER_TEMP/$f.ps1"
+          }
+          exit 0
+      - name: Save results
+        shell: pwsh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lab5/out
+          git commit -m "Lab 5 results"
+          git push
