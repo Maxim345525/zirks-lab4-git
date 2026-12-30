@@ -1,0 +1,49 @@
+﻿PS> Get-LocalGroup 07_* | ForEach-Object { [pscustomobject]@{Group=$_.Name; Members=((Get-LocalGroupMember $_).Name -replace ".*\\") -join ", "} } | Format-Table -Wrap
+Group                             Members                                             
+-----                             -------                                             
+07_Група адміністраторів          07_Адміністратор_01, 07_Адміністратор_02            
+07_Група досвідчених користувачів 07_Досвідчений_01, 07_Досвідчений_02                
+07_Група користувачів             07_Користувач_01, 07_Користувач_02, 07_Користувач_03
+07_Група розробників              07_Розробник_01, 07_Розробник_02, 07_Розробник_03
+
+PS> Get-LocalUser 07_* | Format-Table Name, Enabled, SID -AutoSize
+Name                Enabled SID                                           
+----                ------- ---                                           
+07_Адміністратор_01    True S-1-5-21-1415638094-3867127699-1520483032-1004
+07_Адміністратор_02    True S-1-5-21-1415638094-3867127699-1520483032-1005
+07_Досвідчений_01      True S-1-5-21-1415638094-3867127699-1520483032-1011
+07_Досвідчений_02      True S-1-5-21-1415638094-3867127699-1520483032-1012
+07_Користувач_01       True S-1-5-21-1415638094-3867127699-1520483032-1014
+07_Користувач_02       True S-1-5-21-1415638094-3867127699-1520483032-1015
+07_Користувач_03       True S-1-5-21-1415638094-3867127699-1520483032-1016
+07_Розробник_01        True S-1-5-21-1415638094-3867127699-1520483032-1007
+07_Розробник_02        True S-1-5-21-1415638094-3867127699-1520483032-1008
+07_Розробник_03        True S-1-5-21-1415638094-3867127699-1520483032-1009
+
+PS> net user 07_Користувач_01
+User name                    07_??????????_01
+Full Name                    
+Comment                      
+User's comment               
+Country/region code          000 (System Default)
+Account active               Yes
+Account expires              Never
+
+Password last set            12/30/2026 8:52:20 AM
+Password expires             2/10/2027 8:52:20 AM
+Password changeable          12/30/2026 8:52:20 AM
+Password required            Yes
+User may change password     Yes
+
+Workstations allowed         All
+Logon script                 
+User profile                 
+Home directory               
+Last logon                   Never
+
+Logon hours allowed          All
+
+Local Group Memberships      *07_????? ????????????*Users                
+Global Group memberships     *None                 
+The command completed successfully.
+

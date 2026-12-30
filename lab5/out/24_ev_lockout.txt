@@ -1,0 +1,27 @@
+﻿### Перевірка облікових даних, відмова | ID 4776 | знайдено: 8
+[2026-12-30T08:52:37] ID 4776 | Credential Validation | Audit Failure
+The computer attempted to validate the credentials for an account.
+
+Authentication Package:	MICROSOFT_AUTHENTICATION_PACKAGE_V1_0
+Logon Account:	07_Користувач_03
+Source Workstation:	runnervm4wwbs
+Error Code:	0xC0000234
+
+### Невдалий вхід (аудит входу лише S) | ID 4625 | знайдено: 0
+### Блокування | ID 4740 | знайдено: 1
+[2026-12-30T08:52:37] ID 4740 | User Account Management | Audit Success
+A user account was locked out.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		runnervm4wwbs$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+Account That Was Locked Out:
+	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-1016
+	Account Name:		07_Користувач_03
+
+Additional Information:
+	Caller Computer Name:	runnervm4wwbs
+

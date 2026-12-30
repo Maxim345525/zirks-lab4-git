@@ -1,0 +1,144 @@
+﻿PS> Get-Content $tmp\e1.inf | Select-String "^Audit"
+AuditSystemEvents = 1
+AuditLogonEvents = 1
+AuditObjectAccess = 2
+AuditPrivilegeUse = 1
+AuditPolicyChange = 2
+AuditAccountManage = 1
+AuditProcessTracking = 1
+AuditDSAccess = 3
+AuditAccountLogon = 2
+
+PS> auditpol /get /category:*
+System audit policy
+
+Category/Subcategory                      Setting
+System
+  Security System Extension               Success
+
+  System Integrity                        Success
+
+  IPsec Driver                            Success
+
+  Other System Events                     Success
+
+  Security State Change                   Success
+
+Logon/Logoff
+  Logon                                   Success
+
+  Logoff                                  Success
+
+  Account Lockout                         Success
+
+  IPsec Main Mode                         Success
+
+  IPsec Quick Mode                        Success
+
+  IPsec Extended Mode                     Success
+
+  Special Logon                           Success
+
+  Other Logon/Logoff Events               Success
+
+  Network Policy Server                   Success
+
+  User / Device Claims                    Success
+
+  Group Membership                        Success
+
+  Access Rights                           Success
+
+Object Access
+  File System                             Failure
+
+  Registry                                Failure
+
+  Kernel Object                           Failure
+
+  SAM                                     Failure
+
+  Certification Services                  Failure
+
+  Application Generated                   Failure
+
+  Handle Manipulation                     Failure
+
+  File Share                              Failure
+
+  Filtering Platform Packet Drop          Failure
+
+  Filtering Platform Connection           Failure
+
+  Other Object Access Events              Failure
+
+  Detailed File Share                     Failure
+
+  Removable Storage                       Failure
+
+  Central Policy Staging                  Failure
+
+Privilege Use
+  Non Sensitive Privilege Use             Success
+
+  Other Privilege Use Events              Success
+
+  Sensitive Privilege Use                 Success
+
+Detailed Tracking
+  Process Creation                        Success
+
+  Process Termination                     Success
+
+  DPAPI Activity                          Success
+
+  RPC Events                              Success
+
+  Plug and Play Events                    Success
+
+  Token Right Adjusted Events             Success
+
+Policy Change
+  Audit Policy Change                     Failure
+
+  Authentication Policy Change            Failure
+
+  Authorization Policy Change             Failure
+
+  MPSSVC Rule-Level Policy Change         Failure
+
+  Filtering Platform Policy Change        Failure
+
+  Other Policy Change Events              Failure
+
+Account Management
+  Computer Account Management             Success
+
+  Security Group Management               Success
+
+  Distribution Group Management           Success
+
+  Application Group Management            Success
+
+  Other Account Management Events         Success
+
+  User Account Management                 Success
+
+DS Access
+  Directory Service Access                Success and Failure
+
+  Directory Service Changes               Success and Failure
+
+  Directory Service Replication           Success and Failure
+
+  Detailed Directory Service Replication  Success and Failure
+
+Account Logon
+  Kerberos Service Ticket Operations      Failure
+
+  Other Account Logon Events              Failure
+
+  Kerberos Authentication Service         Failure
+
+  Credential Validation                   Failure
+

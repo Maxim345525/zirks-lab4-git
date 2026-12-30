@@ -1,0 +1,14 @@
+﻿PS> Get-CimInstance Win32_OperatingSystem | Format-List Caption, Version, OSArchitecture
+Caption        : Microsoft Windows Server 2022 Datacenter
+Version        : 10.0.20348
+OSArchitecture : 64-bit
+
+PS> Get-LocalUser | Format-Table Name, Enabled, SID -AutoSize
+Name               Enabled SID                                           
+----               ------- ---                                           
+DefaultAccount       False S-1-5-21-1415638094-3867127699-1520483032-503 
+Guest                False S-1-5-21-1415638094-3867127699-1520483032-501 
+installer             True S-1-5-21-1415638094-3867127699-1520483032-1000
+runneradmin           True S-1-5-21-1415638094-3867127699-1520483032-500 
+WDAGUtilityAccount   False S-1-5-21-1415638094-3867127699-1520483032-504
+

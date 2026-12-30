@@ -1,0 +1,44 @@
+﻿### Відмова в доступі до теки | ID 4656 | знайдено: 12
+[2026-12-30T08:52:28] ID 4656 | File System | Audit Failure
+A handle to an object was requested.
+
+Subject:
+	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-1014
+	Account Name:		07_Користувач_01
+	Account Domain:		runnervm4wwbs
+	Logon ID:		0x1EB6AF
+
+Object:
+	Object Server:		Security
+	Object Type:		File
+	Object Name:		\Device\HarddiskVolume5\07_Folder_03\07_Користувач_01.txt
+	Handle ID:		0x0
+	Resource Attributes:	-
+
+Process Information:
+	Process ID:		0xa0c
+	Process Name:		C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+
+Access Request Information:
+	Transaction ID:		{00000000-0000-0000-0000-000000000000}
+	Accesses:		READ_CONTROL
+				SYNCHRONIZE
+				WriteData (or AddFile)
+				AppendData (or AddSubdirectory or CreatePipeInstance)
+				WriteEA
+				ReadAttributes
+				WriteAttributes
+				
+	Access Reasons:		READ_CONTROL:	Unknown or unchecked
+				SYNCHRONIZE:	Unknown or unchecked
+				WriteData (or AddFile):	Not granted
+				AppendData (or AddSubdirectory or CreatePipeInstance):	Unknown or unchecked
+				WriteEA:	Unknown or unchecked
+				ReadAttributes:	Unknown or unchecked
+				WriteAttributes:	Unknown or unchecked
+				
+	Access Mask:		0x120196
+	Privileges Used for Access Check:	-
+	Restricted SID Count:	0
+
+### Успішний доступ (не аудитується) | ID 4663 | знайдено: 0

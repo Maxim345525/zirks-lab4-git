@@ -1,0 +1,24 @@
+﻿PS> icacls D:\07_Folder_0*
+D:\07_Folder_01 NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                BUILTIN\Administrators:(OI)(CI)(F)
+                runnervm4wwbs\07_????? ???????????????:(OI)(CI)(F)
+
+D:\07_Folder_02 NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                BUILTIN\Administrators:(OI)(CI)(F)
+                runnervm4wwbs\07_????? ???????????:(OI)(CI)(M)
+
+D:\07_Folder_03 NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                BUILTIN\Administrators:(OI)(CI)(F)
+                runnervm4wwbs\07_????? ??????????? ????????????:(OI)(CI)(M)
+
+D:\07_Folder_04 NT AUTHORITY\SYSTEM:(OI)(CI)(F)
+                BUILTIN\Administrators:(OI)(CI)(F)
+                runnervm4wwbs\07_????? ????????????:(OI)(CI)(M)
+
+Successfully processed 4 files; Failed processing 0 files
+
+PS> (Get-Acl D:\07_Folder_02 -Audit).Audit | Format-List IdentityReference, FileSystemRights, AuditFlags
+IdentityReference : Everyone
+FileSystemRights  : FullControl
+AuditFlags        : Failure
+

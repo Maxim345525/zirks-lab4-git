@@ -1,0 +1,83 @@
+﻿### Зміна політики паролів (Authentication Policy Change) | ID 4739 | знайдено: 2
+[2026-12-30T08:52:24] ID 4739 | Authentication Policy Change | Audit Success
+Domain Policy was changed.
+
+Change Type:		Lockout Policy modified
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		runnervm4wwbs$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+Domain:
+	Domain Name:		runnervm4wwbs
+	Domain ID:		S-1-5-21-1415638094-3867127699-1520483032
+
+Changed Attributes:
+	Min. Password Age:	-
+	Max. Password Age:	-
+	Force Logoff:		-
+	Lockout Threshold:	6
+	Lockout Observation Window:	0:00:40:00
+	Lockout Duration:	0:00:40:00
+	Password Properties:	-
+	Min. Password Length:	-
+	Password History Length:	-
+	Machine Account Quota:	-
+	Mixed Domain Mode:	-
+	Domain Behavior Version:	-
+	OEM Information:	-
+
+Additional Information:
+	Privileges:		-
+
+### Audit Policy Change | ID 4719 | знайдено: 2
+[2026-12-30T08:52:47] ID 4719 | Audit Policy Change | Audit Success
+System audit policy was changed.
+
+Subject:
+	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
+	Account Name:		runneradmin
+	Account Domain:		runnervm4wwbs
+	Logon ID:		0xA0107
+
+Audit Policy Change:
+	Category:		Object Access
+	Subcategory:		File System
+	Subcategory GUID:	{0cce921d-69ae-11d9-bed3-505054503030}
+	Changes:		Success removed
+
+### Authorization Policy Change | ID 4704 | знайдено: 1
+[2026-12-30T08:52:50] ID 4704 | Authorization Policy Change | Audit Success
+A user right was assigned.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		runnervm4wwbs$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+Target Account:
+	Account Name:		S-1-5-21-1415638094-3867127699-1520483032-1006
+
+New Right:
+	User Right:		SeProfileSingleProcessPrivilege
+
+### Authentication Policy Change | ID 4717 | знайдено: 1
+[2026-12-30T08:52:50] ID 4717 | Authentication Policy Change | Audit Success
+System security access was granted to an account.
+
+Subject:
+	Security ID:		S-1-5-18
+	Account Name:		runnervm4wwbs$
+	Account Domain:		WORKGROUP
+	Logon ID:		0x3E7
+
+Account Modified:
+	Account Name:		S-1-5-21-1415638094-3867127699-1520483032-1006
+
+Access Granted:
+	Access Right:		SeBatchLogonRight
+
+### Зміна дозволів теки | ID 4670 | знайдено: 0

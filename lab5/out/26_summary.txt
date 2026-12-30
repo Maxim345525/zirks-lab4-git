@@ -1,0 +1,26 @@
+﻿
+Count Name Task                           
+----- ---- ----                           
+  837 4673 Sensitive Privilege Use        
+  594 4688 Process Creation               
+  155 4946 MPSSVC Rule-Level Policy Change
+  111 4945 MPSSVC Rule-Level Policy Change
+  101 4703 Token Right Adjusted Events    
+   93 4689 Process Termination            
+   92 4957 MPSSVC Rule-Level Policy Change
+   88 4624 Logon                          
+   88 4627 Group Membership               
+   68 4672 Special Logon                  
+   55 4948 MPSSVC Rule-Level Policy Change
+   55 4719 Audit Policy Change            
+   39 5379 User Account Management        
+   27 4648 Logon                          
+   27 4799 Security Group Management      
+   25 4674 Sensitive Privilege Use        
+   23 4732 Security Group Management      
+   19 4798 User Account Management        
+   14 4776 Credential Validation          
+   14 4697 Security System Extension      
+
+
+

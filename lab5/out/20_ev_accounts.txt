@@ -1,0 +1,83 @@
+﻿### Створення користувачів і груп | ID 4720,4731,4732 | знайдено: 24
+[2026-12-30T08:52:20] ID 4732 | Security Group Management | Audit Success
+A member was added to a security-enabled local group.
+
+Subject:
+	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
+	Account Name:		runneradmin
+	Account Domain:		runnervm4wwbs
+	Logon ID:		0xA0107
+
+Member:
+	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-1016
+	Account Name:		-
+
+Group:
+	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-1013
+	Group Name:		07_Група користувачів
+	Group Domain:		runnervm4wwbs
+
+Additional Information:
+	Privileges:		-
+
+[2026-12-30T08:52:20] ID 4720 | User Account Management | Audit Success
+A user account was created.
+
+Subject:
+	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
+	Account Name:		runneradmin
+	Account Domain:		runnervm4wwbs
+	Logon ID:		0xA0107
+
+New Account:
+	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-1016
+	Account Name:		07_Користувач_03
+	Account Domain:		runnervm4wwbs
+
+Attributes:
+	SAM Account Name:	07_Користувач_03
+	Display Name:		<value not set>
+	User Principal Name:	-
+	Home Directory:		<value not set>
+	Home Drive:		<value not set>
+	Script Path:		<value not set>
+	Profile Path:		<value not set>
+	User Workstations:	<value not set>
+	Password Last Set:	<never>
+	Account Expires:		<never>
+	Primary Group ID:	513
+	Allowed To Delegate To:	-
+	Old UAC Value:		0x0
+	New UAC Value:		0x15
+	User Account Control:	
+		Account Disabled
+		'Password Not Required' - Enabled
+		'Normal Account' - Enabled
+	User Parameters:	<value not set>
+	SID History:		-
+	Logon Hours:		All
+
+Additional Information:
+	Privileges		-
+
+[2026-12-30T08:52:20] ID 4731 | Security Group Management | Audit Success
+A security-enabled local group was created.
+
+Subject:
+	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
+	Account Name:		runneradmin
+	Account Domain:		runnervm4wwbs
+	Logon ID:		0xA0107
+
+New Group:
+	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-1013
+	Group Name:		07_Група користувачів
+	Group Domain:		runnervm4wwbs
+
+Attributes:
+	SAM Account Name:	07_Група користувачів
+	SID History:		-
+
+Additional Information:
+	Privileges:		-
+

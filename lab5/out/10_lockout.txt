@@ -1,0 +1,11 @@
+﻿Спроба 1: помилка 1326: The user name or password is incorrect
+Спроба 2: помилка 1326: The user name or password is incorrect
+Спроба 3: помилка 1326: The user name or password is incorrect
+Спроба 4: помилка 1326: The user name or password is incorrect
+Спроба 5: помилка 1326: The user name or password is incorrect
+Спроба 6: помилка 1326: The user name or password is incorrect
+Спроба 7: помилка 1909: The referenced account is currently locked out and may not be logged on to
+Правильний пароль: помилка 1909: The referenced account is currently locked out and may not be logged on to
+PS> net user 07_Користувач_03 | Select-String "active"
+Account active               Locked
+

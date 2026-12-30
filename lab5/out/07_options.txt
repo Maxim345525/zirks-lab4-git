@@ -1,0 +1,21 @@
+﻿PS> Get-Content $tmp\e3.inf | Select-String "LanmanWorkstation|LimitBlank|NoConnected|Guest|Administrator"
+AllowAdministratorLockout = 1
+NewAdministratorName = "runneradmin"
+NewGuestName = "07_Guest"
+EnableGuestAccount = 0
+MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System\NoConnectedUser=4,3
+MACHINE\System\CurrentControlSet\Control\Lsa\ForceGuest=4,0
+MACHINE\System\CurrentControlSet\Control\Lsa\LimitBlankPasswordUse=4,1
+MACHINE\System\CurrentControlSet\Services\LanmanWorkstation\Parameters\EnablePlainTextPassword=4,0
+MACHINE\System\CurrentControlSet\Services\LanmanWorkstation\Parameters\EnableSecuritySignature=4,1
+MACHINE\System\CurrentControlSet\Services\LanmanWorkstation\Parameters\RequireSecuritySignature=4,1
+
+PS> Get-SmbClientConfiguration | Format-List RequireSecuritySignature, EnableSecuritySignature
+RequireSecuritySignature : True
+EnableSecuritySignature  : True
+
+PS> Get-LocalUser 07_Guest | Format-List Name, Enabled, SID
+Name    : 07_Guest
+Enabled : False
+SID     : S-1-5-21-1415638094-3867127699-1520483032-501
+

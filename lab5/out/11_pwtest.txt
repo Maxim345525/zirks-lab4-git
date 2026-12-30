@@ -1,0 +1,20 @@
+﻿PS> net user 07_Тест abc12 /add
+net : The password does not meet the password policy requirements. Check the minimum password length, 
+password complexity and password history requirements.
+At line:1 char:1
++ net user 07_Тест abc12 /add 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The password do...y requirements.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+More help is available by typing NET HELPMSG 2245.
+
+PS> net user 07_Тест abcdefg /add
+The command completed successfully.
+
+PS> net user 07_Тест /delete
+The command completed successfully.
+
+Зміна пароля самим користувачем: The password does not meet the password policy requirements. Check the minimum password length, password complexity and password history requirements.
+

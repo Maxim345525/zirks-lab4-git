@@ -1,0 +1,17 @@
+﻿PS> auditpol /get /category:"Policy Change"
+System audit policy
+
+Category/Subcategory                      Setting
+Policy Change
+  Authentication Policy Change            Success and Failure
+
+  Authorization Policy Change             Success and Failure
+
+  MPSSVC Rule-Level Policy Change         Failure
+
+  Filtering Platform Policy Change        Failure
+
+  Other Policy Change Events              Failure
+
+  Audit Policy Change                     Success and Failure
+

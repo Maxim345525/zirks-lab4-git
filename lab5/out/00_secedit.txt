@@ -1,0 +1,5 @@
+﻿secedit audit1.inf: код 0
+secedit audit2.inf: код 0
+secedit account.inf: код 0
+secedit options.inf: код 0
+secedit rights.inf: код 0
