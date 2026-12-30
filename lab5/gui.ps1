@@ -46,16 +46,17 @@ Mmc 'g1_audit' 'mmc.exe' 'secpol.msc' @('l','{RIGHT}','{DOWN}')
 Mmc 'g2_password' 'mmc.exe' 'secpol.msc' @('a','{RIGHT}','{DOWN}')
 Mmc 'g3_lockout' 'mmc.exe' 'secpol.msc' @('a','{RIGHT}','{DOWN}','{DOWN}')
 Mmc 'g4_options' 'mmc.exe' 'secpol.msc' @('l','{RIGHT}','{DOWN}','{DOWN}','{DOWN}')
-Mmc 'g5_users' 'mmc.exe' 'lusrmgr.msc' @('{DOWN}')
-Mmc 'g6_groups' 'mmc.exe' 'lusrmgr.msc' @('{DOWN}','{DOWN}')
-foreach ($id in 4740,4719,4720) {
+Mmc 'g4_client' 'mmc.exe' 'secpol.msc' @('l','{RIGHT}','{DOWN}','{DOWN}','{DOWN}','{TAB}','Microsoft network c','{DOWN}','{DOWN}','{DOWN}','{DOWN}','^{ADD}')
+Mmc 'g5_users' 'mmc.exe' 'lusrmgr.msc' @('{DOWN}','{TAB}','^{ADD}')
+Mmc 'g6_groups' 'mmc.exe' 'lusrmgr.msc' @('{DOWN}','{DOWN}','{TAB}','{END}','^{ADD}')
+foreach ($id in 4740,4719,4720,4656) {
   Mmc "g7_event_$id" 'eventvwr.exe' "/c:Security /f:`"*[System[(EventID=$id)]]`"" @() 1000 700 20
 }
 foreach ($i in 1..4) {
   $f = "07_Folder_0$i"
   [W]::SHObjectProperties([IntPtr]::Zero, 2, "D:\$f", 'Security') | Out-Null
   foreach ($n in 1..40) { [Windows.Forms.Application]::DoEvents(); Start-Sleep -Milliseconds 100 }
-  $h = [W]::FindWindow($null, "$f Properties"); [W]::SetForegroundWindow($h) | Out-Null
+  $h = [W]::FindWindow([NullString]::Value, "$f Properties"); [W]::SetForegroundWindow($h) | Out-Null
   foreach ($n in 1..10) { [Windows.Forms.Application]::DoEvents(); Start-Sleep -Milliseconds 100 }
   Shot "g8_$f" $h
   [Windows.Forms.SendKeys]::SendWait('{ESC}')
