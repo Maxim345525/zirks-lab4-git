@@ -1,12 +1,12 @@
 ﻿### Створення користувачів і груп | ID 4720,4731,4732 | знайдено: 24
-[2026-12-30T08:52:20] ID 4732 | Security Group Management | Audit Success
+[2026-12-30T08:59:19] ID 4732 | Security Group Management | Audit Success
 A member was added to a security-enabled local group.
 
 Subject:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
 	Account Name:		runneradmin
 	Account Domain:		runnervm4wwbs
-	Logon ID:		0xA0107
+	Logon ID:		0xD9AB7
 
 Member:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-1016
@@ -20,14 +20,14 @@ Group:
 Additional Information:
 	Privileges:		-
 
-[2026-12-30T08:52:20] ID 4720 | User Account Management | Audit Success
+[2026-12-30T08:59:19] ID 4720 | User Account Management | Audit Success
 A user account was created.
 
 Subject:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
 	Account Name:		runneradmin
 	Account Domain:		runnervm4wwbs
-	Logon ID:		0xA0107
+	Logon ID:		0xD9AB7
 
 New Account:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-1016
@@ -60,14 +60,14 @@ Attributes:
 Additional Information:
 	Privileges		-
 
-[2026-12-30T08:52:20] ID 4731 | Security Group Management | Audit Success
+[2026-12-30T08:59:18] ID 4731 | Security Group Management | Audit Success
 A security-enabled local group was created.
 
 Subject:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
 	Account Name:		runneradmin
 	Account Domain:		runnervm4wwbs
-	Logon ID:		0xA0107
+	Logon ID:		0xD9AB7
 
 New Group:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-1013

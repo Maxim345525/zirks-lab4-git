@@ -1,21 +1,18 @@
-﻿PS> icacls D:\07_Folder_0*
-D:\07_Folder_01 NT AUTHORITY\SYSTEM:(OI)(CI)(F)
-                BUILTIN\Administrators:(OI)(CI)(F)
-                runnervm4wwbs\07_????? ???????????????:(OI)(CI)(F)
-
-D:\07_Folder_02 NT AUTHORITY\SYSTEM:(OI)(CI)(F)
-                BUILTIN\Administrators:(OI)(CI)(F)
-                runnervm4wwbs\07_????? ???????????:(OI)(CI)(M)
-
-D:\07_Folder_03 NT AUTHORITY\SYSTEM:(OI)(CI)(F)
-                BUILTIN\Administrators:(OI)(CI)(F)
-                runnervm4wwbs\07_????? ??????????? ????????????:(OI)(CI)(M)
-
-D:\07_Folder_04 NT AUTHORITY\SYSTEM:(OI)(CI)(F)
-                BUILTIN\Administrators:(OI)(CI)(F)
-                runnervm4wwbs\07_????? ????????????:(OI)(CI)(M)
-
-Successfully processed 4 files; Failed processing 0 files
+﻿PS> 1..4 | ForEach-Object { $d = "D:\07_Folder_0$_"; (Get-Acl $d).Access | Select-Object @{n="Folder";e={Split-Path $d -Leaf}}, @{n="Identity";e={$_.IdentityReference.Value -replace ".*\\"}}, FileSystemRights, IsInherited } | Format-Table -AutoSize
+Folder       Identity                             FileSystemRights IsInherited
+------       --------                             ---------------- -----------
+07_Folder_01 SYSTEM                                    FullControl       False
+07_Folder_01 Administrators                            FullControl       False
+07_Folder_01 07_Група адміністраторів                  FullControl       False
+07_Folder_02 SYSTEM                                    FullControl       False
+07_Folder_02 Administrators                            FullControl       False
+07_Folder_02 07_Група розробників              Modify, Synchronize       False
+07_Folder_03 SYSTEM                                    FullControl       False
+07_Folder_03 Administrators                            FullControl       False
+07_Folder_03 07_Група досвідчених користувачів Modify, Synchronize       False
+07_Folder_04 SYSTEM                                    FullControl       False
+07_Folder_04 Administrators                            FullControl       False
+07_Folder_04 07_Група користувачів             Modify, Synchronize       False
 
 PS> (Get-Acl D:\07_Folder_02 -Audit).Audit | Format-List IdentityReference, FileSystemRights, AuditFlags
 IdentityReference : Everyone

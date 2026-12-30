@@ -1,12 +1,12 @@
 ﻿### Процеси | ID 4688 | знайдено: 1
-[2026-12-30T08:53:00] ID 4688 | Process Creation | Audit Success
+[2026-12-30T09:00:01] ID 4688 | Process Creation | Audit Success
 A new process has been created.
 
 Creator Subject:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
 	Account Name:		runneradmin
 	Account Domain:		runnervm4wwbs
-	Logon ID:		0xA0107
+	Logon ID:		0xD9AB7
 
 Target Subject:
 	Security ID:		S-1-0-0
@@ -15,11 +15,11 @@ Target Subject:
 	Logon ID:		0x0
 
 Process Information:
-	New Process ID:		0x171c
+	New Process ID:		0x18ec
 	New Process Name:	C:\Windows\System32\whoami.exe
 	Token Elevation Type:	TokenElevationTypeDefault (1)
 	Mandatory Label:		S-1-16-12288
-	Creator Process ID:	0x1414
+	Creator Process ID:	0x1c50
 	Creator Process Name:	C:\Windows\System32\cmd.exe
 	Process Command Line:	
 
@@ -32,35 +32,35 @@ Type 2 is an elevated token with no privileges removed or groups disabled.  An e
 Type 3 is a limited token with administrative privileges removed and administrative groups disabled.  The limited token is used when User Account Control is enabled, the application does not require administrative privilege, and the user does not choose to start the program using Run as administrator.
 
 ### Привілеї | ID 4673,4674 | знайдено: 2
-[2026-12-30T08:53:01] ID 4673 | Sensitive Privilege Use | Audit Success
+[2026-12-30T09:00:02] ID 4673 | Sensitive Privilege Use | Audit Success
 A privileged service was called.
 
 Subject:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
 	Account Name:		runneradmin
 	Account Domain:		runnervm4wwbs
-	Logon ID:		0xA0107
+	Logon ID:		0xD9AB7
 
 Service:
 	Server:	Security
 	Service Name:	-
 
 Process:
-	Process ID:	0xa0c
+	Process ID:	0xa4c
 	Process Name:	C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
 
 Service Request Information:
 	Privileges:		SeSystemtimePrivilege
 
 ### Системні події | ID 4616,4697 | знайдено: 3
-[2026-12-30T08:53:01] ID 4697 | Security System Extension | Audit Success
+[2026-12-30T09:00:02] ID 4697 | Security System Extension | Audit Success
 A service was installed in the system.
 
 Subject:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
 	Account Name:		runneradmin
 	Account Domain:		runnervm4wwbs
-	Logon ID:		0xA0107
+	Logon ID:		0xD9AB7
 
 Service Information:
 	Service Name: 		Lab5Svc
@@ -69,21 +69,21 @@ Service Information:
 	Service Start Type:	3
 	Service Account: 		LocalSystem
 
-[2026-12-30T08:53:01] ID 4616 | Security State Change | Audit Success
+[2026-12-30T09:00:02] ID 4616 | Security State Change | Audit Success
 The system time was changed.
 
 Subject:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
 	Account Name:		runneradmin
 	Account Domain:		runnervm4wwbs
-	Logon ID:		0xA0107
+	Logon ID:		0xD9AB7
 
 Process Information:
-	Process ID:	0xa0c
+	Process ID:	0xa4c
 	Name:		C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
 
-Previous Time:		‎2026‎-‎12‎-‎30T08:53:01.081000000Z
-New Time:		‎2026‎-‎12‎-‎30T08:53:01.081000000Z
+Previous Time:		‎2026‎-‎12‎-‎30T09:00:02.247000000Z
+New Time:		‎2026‎-‎12‎-‎30T09:00:02.247000000Z
 
 This event is generated when the system time is changed. It is normal for the Windows Time Service, which runs with System privilege, to change the system time on a regular basis. Other system time changes may be indicative of attempts to tamper with the computer.
 

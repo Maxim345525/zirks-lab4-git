@@ -1,5 +1,5 @@
 ﻿### Зміна політики паролів (Authentication Policy Change) | ID 4739 | знайдено: 2
-[2026-12-30T08:52:24] ID 4739 | Authentication Policy Change | Audit Success
+[2026-12-30T08:59:22] ID 4739 | Authentication Policy Change | Audit Success
 Domain Policy was changed.
 
 Change Type:		Lockout Policy modified
@@ -33,14 +33,14 @@ Additional Information:
 	Privileges:		-
 
 ### Audit Policy Change | ID 4719 | знайдено: 2
-[2026-12-30T08:52:47] ID 4719 | Audit Policy Change | Audit Success
+[2026-12-30T08:59:45] ID 4719 | Audit Policy Change | Audit Success
 System audit policy was changed.
 
 Subject:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
 	Account Name:		runneradmin
 	Account Domain:		runnervm4wwbs
-	Logon ID:		0xA0107
+	Logon ID:		0xD9AB7
 
 Audit Policy Change:
 	Category:		Object Access
@@ -49,7 +49,7 @@ Audit Policy Change:
 	Changes:		Success removed
 
 ### Authorization Policy Change | ID 4704 | знайдено: 1
-[2026-12-30T08:52:50] ID 4704 | Authorization Policy Change | Audit Success
+[2026-12-30T08:59:48] ID 4704 | Authorization Policy Change | Audit Success
 A user right was assigned.
 
 Subject:
@@ -65,7 +65,7 @@ New Right:
 	User Right:		SeProfileSingleProcessPrivilege
 
 ### Authentication Policy Change | ID 4717 | знайдено: 1
-[2026-12-30T08:52:50] ID 4717 | Authentication Policy Change | Audit Success
+[2026-12-30T08:59:48] ID 4717 | Authentication Policy Change | Audit Success
 System security access was granted to an account.
 
 Subject:
@@ -81,3 +81,4 @@ Access Granted:
 	Access Right:		SeBatchLogonRight
 
 ### Зміна дозволів теки | ID 4670 | знайдено: 0
+### Зміна дозволів теки з SACL на успіх | ID 4670 | знайдено: 0

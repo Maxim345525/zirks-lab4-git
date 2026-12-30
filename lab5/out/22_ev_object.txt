@@ -1,22 +1,22 @@
 ﻿### Відмова в доступі до теки | ID 4656 | знайдено: 12
-[2026-12-30T08:52:28] ID 4656 | File System | Audit Failure
+[2026-12-30T08:59:26] ID 4656 | File System | Audit Failure
 A handle to an object was requested.
 
 Subject:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-1014
 	Account Name:		07_Користувач_01
 	Account Domain:		runnervm4wwbs
-	Logon ID:		0x1EB6AF
+	Logon ID:		0x1F5FDB
 
 Object:
 	Object Server:		Security
 	Object Type:		File
-	Object Name:		\Device\HarddiskVolume5\07_Folder_03\07_Користувач_01.txt
+	Object Name:		\Device\HarddiskVolume6\07_Folder_03\07_Користувач_01.txt
 	Handle ID:		0x0
 	Resource Attributes:	-
 
 Process Information:
-	Process ID:		0xa0c
+	Process ID:		0xa4c
 	Process Name:		C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
 
 Access Request Information:

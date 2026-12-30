@@ -1,12 +1,12 @@
 ﻿### Успішний вхід | ID 4624 | знайдено: 4
-[2026-12-30T08:52:28] ID 4624 | Logon | Audit Success
+[2026-12-30T08:59:26] ID 4624 | Logon | Audit Success
 An account was successfully logged on.
 
 Subject:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-500
 	Account Name:		runneradmin
 	Account Domain:		runnervm4wwbs
-	Logon ID:		0xA0107
+	Logon ID:		0xD9AB7
 
 Logon Information:
 	Logon Type:		2
@@ -20,14 +20,14 @@ New Logon:
 	Security ID:		S-1-5-21-1415638094-3867127699-1520483032-1007
 	Account Name:		07_Розробник_01
 	Account Domain:		runnervm4wwbs
-	Logon ID:		0x1EB40F
+	Logon ID:		0x1F5D3B
 	Linked Logon ID:		0x0
 	Network Account Name:	-
 	Network Account Domain:	-
 	Logon GUID:		{00000000-0000-0000-0000-000000000000}
 
 Process Information:
-	Process ID:		0xa0c
+	Process ID:		0xa4c
 	Process Name:		C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
 
 Network Information:
